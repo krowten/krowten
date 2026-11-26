@@ -8,6 +8,7 @@ Full-stack TypeScript developer. I build my own products end to end and publish 
 | --- | --- |
 | **[svelte-ws](https://github.com/krowten/svelte-ws)**<br><sub>[Docs](https://krowten.github.io/svelte-ws/) · [npm](https://www.npmjs.com/package/svelte-ws)</sub> | WebSocket remote functions for SvelteKit: realtime streams and mutations over one multiplexed connection, with an in-memory or Redis pub/sub bus.<br>`SvelteKit` `WebSockets` `Redis` |
 | **[svelte-dialect](https://github.com/krowten/svelte-dialect)**<br><sub>[Docs](https://krowten.github.io/svelte-dialect/) · [npm](https://www.npmjs.com/package/svelte-dialect)</sub> | Svelte 5 i18n on MessageFormat 2: a rune-based locale, negotiated on the server per request, with URL routing and typed message keys.<br>`Svelte 5` `SvelteKit` `MessageFormat 2` |
+| **[svelte-edda](https://github.com/krowten/svelte-edda)**<br><sub>[Docs](https://krowten.github.io/svelte-edda/) · [npm](https://www.npmjs.com/package/svelte-edda)</sub> | Static documentation site generator for Markdown on Svelte 5 and Vite: live Svelte demos inside pages, Pagefind search, translations, versioned docs and llms.txt for AI agents.<br>`Svelte 5` `Vite` `Pagefind` |
 | **[svelte-heroicons](https://github.com/krowten/svelte-heroicons)**<br><sub>[Icon browser](https://krowten.github.io/svelte-heroicons/) · [npm](https://www.npmjs.com/package/@krowten/svelte-heroicons)</sub> | All 324 Heroicons for Svelte 5, through one typed `<Icon name>` component or as tree-shakeable components.<br>`Svelte 5` `TypeScript` `SVG` |
 
 ## AI tooling
