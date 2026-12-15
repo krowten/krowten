@@ -1,6 +1,6 @@
 # Vladimir Kraikovskii
 
-Full-stack TypeScript developer. I build my own products end to end and publish the reusable parts as open source. Find me on [LinkedIn](https://www.linkedin.com/in/krowten).
+Full-stack TypeScript developer, building for the web since 2008. Since 2017 I have been building my own products from architecture to deployment, with SvelteKit and React, Node.js and Bun, PostgreSQL and Redis. The projects below are the parts of that work I published as open source.
 
 ### TypeScript and developer tools
 
