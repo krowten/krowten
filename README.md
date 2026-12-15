@@ -6,7 +6,7 @@ Full-stack TypeScript developer, working on the web since 2008. Since 2017 I hav
 
 <table>
 <tr>
-<td width="28%"><b><a href="https://github.com/veritumjs/veritum">veritum</a></b><br><sub><a href="https://veritumjs.dev">Docs</a></sub></td>
+<td width="28%"><b><a href="https://github.com/veritumjs/veritum">veritum</a></b><br><sub><a href="https://veritumjs.dev">Docs</a> · <a href="https://studio.veritumjs.dev">Studio</a> · <a href="https://www.npmjs.com/package/veritum">npm</a></sub></td>
 <td>Typed RPC framework on JSON Schema: one schema drives validation, TypeScript types and the docs. Field selection like GraphQL, subscriptions, HTTP caching and a built-in MCP endpoint for AI agents. Runs on Bun, Node, Deno and Cloudflare Workers.<br><code>JSON Schema</code> <code>JSON-RPC</code> <code>MCP</code></td>
 </tr>
 <tr>
