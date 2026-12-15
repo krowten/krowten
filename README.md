@@ -2,27 +2,57 @@
 
 Full-stack TypeScript developer. I build my own products end to end and publish the reusable parts as open source. Find me on [LinkedIn](https://www.linkedin.com/in/krowten).
 
-## TypeScript and developer tools
+### TypeScript and developer tools
 
-| Project | What it does |
-| --- | --- |
-| **[veritum](https://github.com/veritumjs/veritum)**<br><sub>[Docs](https://veritumjs.dev)</sub> | Typed RPC framework on JSON Schema: one schema drives validation, TypeScript types and the docs. Field selection like GraphQL, subscriptions, HTTP caching and a built-in MCP endpoint for AI agents. Runs on Bun, Node, Deno and Cloudflare Workers.<br>`JSON Schema` `JSON-RPC` `MCP` |
-| **[broker-kit](https://github.com/krowten/broker-kit)**<br><sub>[Docs](https://krowten.github.io/broker-kit/) · [npm](https://www.npmjs.com/package/broker-kit)</sub> | Background jobs and service-to-service messaging for TypeScript over PostgreSQL, RabbitMQ, NATS JetStream and Redis Streams, with CloudEvents messages, typed contracts and OpenTelemetry tracing.<br>`PostgreSQL` `RabbitMQ` `NATS` `Redis` |
-| **[typebox-standard-schema](https://github.com/krowten/typebox-standard-schema)**<br><sub>[Docs](https://krowten.github.io/typebox-standard-schema/) · [npm](https://www.npmjs.com/package/typebox-standard-schema)</sub> | Makes TypeBox schemas work as Standard Schema validators in tRPC, Hono, Elysia and TanStack Form, and derives read and write shapes from one schema.<br>`TypeBox` `Standard Schema` `JSON Schema` |
-| **[sourcebeam](https://github.com/krowten/sourcebeam)**<br><sub>[VS Code](https://marketplace.visualstudio.com/items?itemName=krowten.sourcebeam-vscode) · [JetBrains](https://plugins.jetbrains.com/plugin/34643-sourcebeam)</sub> | Read-only live code sharing from VS Code and JetBrains IDEs to the browser, self-hosted. Built for teaching and code walkthroughs.<br>`Cloudflare Workers` `Durable Objects` `SvelteKit` |
+<table>
+<tr>
+<td width="28%"><b><a href="https://github.com/veritumjs/veritum">veritum</a></b><br><sub><a href="https://veritumjs.dev">Docs</a></sub></td>
+<td>Typed RPC framework on JSON Schema: one schema drives validation, TypeScript types and the docs. Field selection like GraphQL, subscriptions, HTTP caching and a built-in MCP endpoint for AI agents. Runs on Bun, Node, Deno and Cloudflare Workers.<br><code>JSON Schema</code> <code>JSON-RPC</code> <code>MCP</code></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/krowten/broker-kit">broker-kit</a></b><br><sub><a href="https://krowten.github.io/broker-kit/">Docs</a> · <a href="https://www.npmjs.com/package/broker-kit">npm</a></sub></td>
+<td>Background jobs and service-to-service messaging for TypeScript over PostgreSQL, RabbitMQ, NATS JetStream and Redis Streams, with CloudEvents messages, typed contracts and OpenTelemetry tracing.<br><code>PostgreSQL</code> <code>RabbitMQ</code> <code>NATS</code> <code>Redis</code></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/krowten/typebox-standard-schema">typebox-standard-schema</a></b><br><sub><a href="https://krowten.github.io/typebox-standard-schema/">Docs</a> · <a href="https://www.npmjs.com/package/typebox-standard-schema">npm</a></sub></td>
+<td>Makes TypeBox schemas work as Standard Schema validators in tRPC, Hono, Elysia and TanStack Form, and derives read and write shapes from one schema.<br><code>TypeBox</code> <code>Standard Schema</code> <code>JSON Schema</code></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/krowten/sourcebeam">sourcebeam</a></b><br><sub><a href="https://marketplace.visualstudio.com/items?itemName=krowten.sourcebeam-vscode">VS Code</a> · <a href="https://plugins.jetbrains.com/plugin/34643-sourcebeam">JetBrains</a></sub></td>
+<td>Read-only live code sharing from VS Code and JetBrains IDEs to the browser, self-hosted. Built for teaching and code walkthroughs.<br><code>Cloudflare Workers</code> <code>Durable Objects</code> <code>SvelteKit</code></td>
+</tr>
+</table>
 
-## Svelte and SvelteKit libraries
+### Svelte and SvelteKit libraries
 
-| Project | What it does |
-| --- | --- |
-| **[svelte-ws](https://github.com/krowten/svelte-ws)**<br><sub>[Docs](https://krowten.github.io/svelte-ws/) · [npm](https://www.npmjs.com/package/svelte-ws)</sub> | WebSocket remote functions for SvelteKit: realtime streams and mutations over one multiplexed connection, with an in-memory or Redis pub/sub bus.<br>`SvelteKit` `WebSockets` `Redis` |
-| **[svelte-dialect](https://github.com/krowten/svelte-dialect)**<br><sub>[Docs](https://krowten.github.io/svelte-dialect/) · [npm](https://www.npmjs.com/package/svelte-dialect)</sub> | Svelte 5 i18n on MessageFormat 2: a rune-based locale, negotiated on the server per request, with URL routing and typed message keys.<br>`Svelte 5` `SvelteKit` `MessageFormat 2` |
-| **[svelte-edda](https://github.com/krowten/svelte-edda)**<br><sub>[Docs](https://krowten.github.io/svelte-edda/) · [npm](https://www.npmjs.com/package/svelte-edda)</sub> | Static documentation site generator for Markdown on Svelte 5 and Vite: live Svelte demos inside pages, Pagefind search, translations, versioned docs and llms.txt for AI agents.<br>`Svelte 5` `Vite` `Pagefind` |
-| **[svelte-heroicons](https://github.com/krowten/svelte-heroicons)**<br><sub>[Icon browser](https://krowten.github.io/svelte-heroicons/) · [npm](https://www.npmjs.com/package/@krowten/svelte-heroicons)</sub> | All 324 Heroicons for Svelte 5, through one typed `<Icon name>` component or as tree-shakeable components.<br>`Svelte 5` `TypeScript` `SVG` |
+<table>
+<tr>
+<td width="28%"><b><a href="https://github.com/krowten/svelte-ws">svelte-ws</a></b><br><sub><a href="https://krowten.github.io/svelte-ws/">Docs</a> · <a href="https://www.npmjs.com/package/svelte-ws">npm</a></sub></td>
+<td>WebSocket remote functions for SvelteKit: realtime streams and mutations over one multiplexed connection, with an in-memory or Redis pub/sub bus.<br><code>SvelteKit</code> <code>WebSockets</code> <code>Redis</code></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/krowten/svelte-dialect">svelte-dialect</a></b><br><sub><a href="https://krowten.github.io/svelte-dialect/">Docs</a> · <a href="https://www.npmjs.com/package/svelte-dialect">npm</a></sub></td>
+<td>Svelte 5 i18n on MessageFormat 2: a rune-based locale, negotiated on the server per request, with URL routing and typed message keys.<br><code>Svelte 5</code> <code>SvelteKit</code> <code>MessageFormat 2</code></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/krowten/svelte-edda">svelte-edda</a></b><br><sub><a href="https://krowten.github.io/svelte-edda/">Docs</a> · <a href="https://www.npmjs.com/package/svelte-edda">npm</a></sub></td>
+<td>Static documentation site generator for Markdown on Svelte 5 and Vite: live Svelte demos inside pages, Pagefind search, translations, versioned docs and llms.txt for AI agents.<br><code>Svelte 5</code> <code>Vite</code> <code>Pagefind</code></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/krowten/svelte-heroicons">svelte-heroicons</a></b><br><sub><a href="https://krowten.github.io/svelte-heroicons/">Icon browser</a> · <a href="https://www.npmjs.com/package/@krowten/svelte-heroicons">npm</a></sub></td>
+<td>All 324 Heroicons for Svelte 5, through one typed <code>&lt;Icon name&gt;</code> component or as tree-shakeable components.<br><code>Svelte 5</code> <code>TypeScript</code> <code>SVG</code></td>
+</tr>
+</table>
 
-## AI tooling
+### AI tooling
 
-| Project | What it does |
-| --- | --- |
-| **[claude-media-generation](https://github.com/krowten/claude-media-generation)** | Claude Code plugin that generates images, SVGs and video through fal.ai, then optimizes them locally.<br>`Claude Code` `fal.ai` `ffmpeg` |
-| **[create-bun-mcp](https://github.com/krowten/create-bun-mcp)**<br><sub>[npm](https://www.npmjs.com/package/create-bun-mcp)</sub> | Starter for MCP servers on Bun, with stdio and Streamable HTTP transports.<br>`Bun` `MCP` `TypeScript` |
+<table>
+<tr>
+<td width="28%"><b><a href="https://github.com/krowten/claude-media-generation">claude-media-generation</a></b></td>
+<td>Claude Code plugin that generates images, SVGs and video through fal.ai, then optimizes them locally.<br><code>Claude Code</code> <code>fal.ai</code> <code>ffmpeg</code></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/krowten/create-bun-mcp">create-bun-mcp</a></b><br><sub><a href="https://www.npmjs.com/package/create-bun-mcp">npm</a></sub></td>
+<td>Starter for MCP servers on Bun, with stdio and Streamable HTTP transports.<br><code>Bun</code> <code>MCP</code> <code>TypeScript</code></td>
+</tr>
+</table>
