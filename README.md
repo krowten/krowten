@@ -2,6 +2,15 @@
 
 Full-stack TypeScript developer. I build my own products end to end and publish the reusable parts as open source. Find me on [LinkedIn](https://www.linkedin.com/in/krowten).
 
+## TypeScript and developer tools
+
+| Project | What it does |
+| --- | --- |
+| **[veritum](https://github.com/veritumjs/veritum)**<br><sub>[Docs](https://veritumjs.dev)</sub> | Typed RPC framework on JSON Schema: one schema drives validation, TypeScript types and the docs. Field selection like GraphQL, subscriptions, HTTP caching and a built-in MCP endpoint for AI agents. Runs on Bun, Node, Deno and Cloudflare Workers.<br>`JSON Schema` `JSON-RPC` `MCP` |
+| **[broker-kit](https://github.com/krowten/broker-kit)**<br><sub>[Docs](https://krowten.github.io/broker-kit/) · [npm](https://www.npmjs.com/package/broker-kit)</sub> | Background jobs and service-to-service messaging for TypeScript over PostgreSQL, RabbitMQ, NATS JetStream and Redis Streams, with CloudEvents messages, typed contracts and OpenTelemetry tracing.<br>`PostgreSQL` `RabbitMQ` `NATS` `Redis` |
+| **[typebox-standard-schema](https://github.com/krowten/typebox-standard-schema)**<br><sub>[Docs](https://krowten.github.io/typebox-standard-schema/) · [npm](https://www.npmjs.com/package/typebox-standard-schema)</sub> | Makes TypeBox schemas work as Standard Schema validators in tRPC, Hono, Elysia and TanStack Form, and derives read and write shapes from one schema.<br>`TypeBox` `Standard Schema` `JSON Schema` |
+| **[sourcebeam](https://github.com/krowten/sourcebeam)**<br><sub>[VS Code](https://marketplace.visualstudio.com/items?itemName=krowten.sourcebeam-vscode) · [JetBrains](https://plugins.jetbrains.com/plugin/34643-sourcebeam)</sub> | Read-only live code sharing from VS Code and JetBrains IDEs to the browser, self-hosted. Built for teaching and code walkthroughs.<br>`Cloudflare Workers` `Durable Objects` `SvelteKit` |
+
 ## Svelte and SvelteKit libraries
 
 | Project | What it does |
@@ -17,11 +26,3 @@ Full-stack TypeScript developer. I build my own products end to end and publish 
 | --- | --- |
 | **[claude-media-generation](https://github.com/krowten/claude-media-generation)** | Claude Code plugin that generates images, SVGs and video through fal.ai, then optimizes them locally.<br>`Claude Code` `fal.ai` `ffmpeg` |
 | **[create-bun-mcp](https://github.com/krowten/create-bun-mcp)**<br><sub>[npm](https://www.npmjs.com/package/create-bun-mcp)</sub> | Starter for MCP servers on Bun, with stdio and Streamable HTTP transports.<br>`Bun` `MCP` `TypeScript` |
-
-## TypeScript and developer tools
-
-| Project | What it does |
-| --- | --- |
-| **[broker-kit](https://github.com/krowten/broker-kit)**<br><sub>[Docs](https://krowten.github.io/broker-kit/) · [npm](https://www.npmjs.com/package/broker-kit)</sub> | Background jobs and service-to-service messaging for TypeScript over PostgreSQL, RabbitMQ, NATS JetStream and Redis Streams, with CloudEvents messages, typed contracts and OpenTelemetry tracing.<br>`PostgreSQL` `RabbitMQ` `NATS` `Redis` |
-| **[typebox-standard-schema](https://github.com/krowten/typebox-standard-schema)**<br><sub>[Docs](https://krowten.github.io/typebox-standard-schema/) · [npm](https://www.npmjs.com/package/typebox-standard-schema)</sub> | Makes TypeBox schemas work as Standard Schema validators in tRPC, Hono, Elysia and TanStack Form, and derives read and write shapes from one schema.<br>`TypeBox` `Standard Schema` `JSON Schema` |
-| **[sourcebeam](https://github.com/krowten/sourcebeam)**<br><sub>[VS Code](https://marketplace.visualstudio.com/items?itemName=krowten.sourcebeam-vscode) · [JetBrains](https://plugins.jetbrains.com/plugin/34643-sourcebeam)</sub> | Read-only live code sharing from VS Code and JetBrains IDEs to the browser, self-hosted. Built for teaching and code walkthroughs.<br>`Cloudflare Workers` `Durable Objects` `SvelteKit` |
